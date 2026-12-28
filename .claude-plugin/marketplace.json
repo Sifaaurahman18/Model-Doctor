@@ -1,0 +1,12 @@
+{
+  "name": "model-doctor",
+  "description": "Model Doctor: find out why a machine learning model misbehaves, and fix it.",
+  "owner": { "name": "Sifaaurahman18" },
+  "plugins": [
+    {
+      "name": "model-doctor",
+      "source": "./",
+      "description": "Diagnoses and repairs machine learning models on tabular data."
+    }
+  ]
+}

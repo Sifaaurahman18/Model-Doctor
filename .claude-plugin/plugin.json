@@ -1,0 +1,10 @@
+{
+  "name": "model-doctor",
+  "version": "1.0.0",
+  "description": "Diagnoses machine learning models that misbehave: leakage, overfitting, wrong splits, misleading metrics and drift. Proves the cause, fixes the code and shows an honest before and after.",
+  "author": { "name": "Sifaaurahman18" },
+  "homepage": "https://github.com/Sifaaurahman18/model-doctor",
+  "repository": "https://github.com/Sifaaurahman18/model-doctor",
+  "license": "MIT",
+  "keywords": ["data-science", "machine-learning", "data-leakage", "overfitting", "model-evaluation", "scikit-learn"]
+}
